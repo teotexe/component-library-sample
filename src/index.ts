@@ -1,1 +1,1 @@
-export { AnimatedText } from './components/AnimatedText/component';
+export { Component1 } from './components/Component1/component.tsx';

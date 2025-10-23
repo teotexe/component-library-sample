@@ -1,37 +1,23 @@
-# What does it do?
+A reusable sample for JavaScript component libraries built with **TypeScript**, **Rollup**, and **Babel**. This sample is designed for easy integration with React projects and supports modern ES modules.
 
-This component renders animated SVG text by loading a custom font via [opentype.js](https://opentype.js.org/).  
-It progressively draws each character’s outline and then fills it, creating a handwriting-like animation.
+Just add package specs and packages and start writing your components without caring about bundling and transpiling.
 
----
+Supports styles with css modules.
 
-## ✨ Features
-- Load any custom font (local or remote) using `opentype.js`.
-- Animate SVG path strokes to simulate handwriting.
-- Configurable animation speed, delay, easing, stroke, and fill colors.
-- Automatically scales to the desired width and preserves aspect ratio.
-- Optional infinite repetition of the animation.
+``` js
+// Just add package specs and packages
+|-- package.json
+// Already configured
+|-- rollup.config.js
+|-- tsconfig.json
+// Source code
+|-- src
+  |-- global.d.ts
+  |-- index.ts
+  |-- components
+    // Your components here styled with css modules
+```
 
----
+Intended for educational purposes, try to understand everything and learn to build your own stack. 
 
-## 🚀 Usage
-
-```tsx
-import { AnimatedText } from "./AnimatedText";
-
-export default function Example() {
-  return (
-    <AnimatedText
-      font="/fonts/MyFont.ttf"
-      text="Hello World"
-      width={400}
-      delay={0.2}
-      duration={4}
-      strokeWidth={3}
-      strokeColor="#ff0000"
-      fillColor="#ffff00"
-      timingFunction="ease-out"
-      repeat={true}
-    />
-  );
-}
+If you wanna learn more refer to my blog's [article](https://teotexe.vercel.app/blog/BundlersUnbundled)

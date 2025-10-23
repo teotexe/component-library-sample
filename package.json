@@ -1,7 +1,19 @@
 {
-  "name": "animated-text-component",
-  "version": "1.0.10",
-  "description": "A svg animated text generator",
+  "name": "your_package_name",
+  "version": "0.0.1",
+  "description": "Your component description here",
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": ["your", "component", "keywords", "here"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/your-repo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/your-repo/issues"
+  },
+  "homepage": "https://github.com/yourusername/your-repo#readme",
+
   "type": "module",
   "module": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -10,27 +22,23 @@
     "build:types": "tsc",
     "build": "rm -rf dist && npm run build:js && npm run build:types"
   },
-  "keywords": [],
-  "author": "Matteo Tacconi",
-  "license": "MIT",
+
   "files": [
     "dist",
     "README.md",
     "LICENSE"
   ],
   "peerDependencies": {
-    "opentype.js": "^1.3.4",
     "react": "^18.2.0 || ^19.0.0",
     "react-dom": "^18.2.0 || ^19.0.0"
+    
   },
   "devDependencies": {
     "@babel/preset-env": "^7.28.3",
     "@babel/preset-react": "^7.27.1",
     "@babel/preset-typescript": "^7.27.1",
     "@rollup/plugin-babel": "^6.0.3",
-    "@rollup/plugin-commonjs": "^24.0.1",
     "@rollup/plugin-node-resolve": "^15.0.1",
-    "@types/opentype.js": "^1.3.8",
     "@types/react": "^18.2.12",
     "postcss": "^8.4.30",
     "postcss-import": "^15.1.0",
@@ -53,13 +61,5 @@
       ],
       "@babel/preset-typescript"
     ]
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/teotexe/animated-text-component.git"
-  },
-  "bugs": {
-    "url": "https://github.com/teotexe/animated-text-component/issues"
-  },
-  "homepage": "https://github.com/teotexe/animated-text-component#readme"
+  }
 }
